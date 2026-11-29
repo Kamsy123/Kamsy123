@@ -53,7 +53,7 @@ A cybersecurity project completed during CodePath's CYB102 course that involved 
 
 
 ## Connect With Me
-
+- [LinkedIn](https://www.linkedin.com/in/kamsiyochukwu-onwusowulu-334a41395)
 - [GitHub](https://github.com/Kamsy123)
 
 
