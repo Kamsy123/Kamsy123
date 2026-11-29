@@ -1,16 +1,48 @@
 ## Hi there 👋
 
-<!--
-**Kamsy123/Kamsy123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub Portfolio!
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My name is Kamsiyochukwu Onwusowulu. I am a Computer
+Science student at the University of Illinois Chicago,
+with a concentration in Computer Information Systems.
+
+I am passionate about information technology, cybersecurity,
+and software development. I enjoy solving problems, learning
+new technologies, and developing my technical skills.
+
+I am also a graduate of Joliet Junior College and have
+completed CodePath's CYB102 Cybersecurity course, where
+I gained hands-on experience in network security.
+
+Outside of academics, I am involved in the National Society
+of Black Engineers (NSBE), where I serve as an Assistant
+Treasurer. I enjoy connecting with others and taking advantage
+of opportunities for personal and professional growth.
+
+## Technical Skills
+
+- Programming Languages: C, C++, Python
+- Cybersecurity Tools: Wireshark, Splunk
+- Operating Systems: Windows, Linux
+- Developer Tools: Git, GitHub
+- Problem-Solving and Debugging
+
+## Table of Contents
+
+- Project 1: Coming Soon
+- Project 2: Coming Soon
+
+## Career Interests
+
+- Information Technology
+- Cybersecurity
+- Computer Information Systems
+
+
+## Connect With Me
+
+- [GitHub](https://github.com/Kamsy123)
+
+
