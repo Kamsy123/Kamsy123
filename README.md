@@ -31,7 +31,13 @@ of opportunities for personal and professional growth.
 
 ## Table of Contents
 
-- Project 1: Coming Soon
+- Project 1 [GlobeCast](https://github.com/Kamsy123/GlobeCast)
+
+An interactive website developed during UIC's SparkHacks
+2026 hackathon that allows users to discover actors from
+different countries and explore their upcoming movies.
+
+Technologies: HTML, CSS, JavaScript, GitHub
 - Project 2: Coming Soon
 
 ## Career Interests
