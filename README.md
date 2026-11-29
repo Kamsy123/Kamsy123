@@ -38,7 +38,12 @@ An interactive website developed during UIC's SparkHacks
 different countries and explore their upcoming movies.
 
 Technologies: HTML, CSS, JavaScript, GitHub
-- Project 2: Coming Soon
+
+- Project 2:[Security Log Analysis Using Splunk](https://github.com/Kamsy123/Splunk-Security-Log-Analysis)
+
+A cybersecurity project completed during CodePath's CYB102 course that involved analyzing security logs, investigating login activity, and reviewing failed login events using Splunk.
+
+**Skills:** Splunk, SPL, SIEM, Security Monitoring, Log Analysis
 
 ## Career Interests
 
